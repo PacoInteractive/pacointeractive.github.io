@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pacointeractive.github.io/sitemap.xml
-Sitemap: https://pacointeractive.github.io/Jayraid/sitemap.xml
